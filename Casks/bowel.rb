@@ -1,6 +1,6 @@
 cask "bowel" do
-  version "0.4.11"
-  sha256 "b0bef05f8d0e38ac45d4775097de0b87e15f67290ba93a5814ca5d66a63ffe81"
+  version "0.4.12"
+  sha256 "d86fa43ff9024fdba0bfc93d5ded288aa89e7923964bf6c398782ae167c41148"
 
   url "https://github.com/21stware/bowel/releases/download/v#{version}/bowel-#{version}-arm64.dmg"
   name "bowel"
