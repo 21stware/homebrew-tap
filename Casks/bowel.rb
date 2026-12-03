@@ -1,8 +1,11 @@
 cask "bowel" do
-  version "0.4.12"
-  sha256 "d86fa43ff9024fdba0bfc93d5ded288aa89e7923964bf6c398782ae167c41148"
+  arch arm: "arm64", intel: "amd64"
 
-  url "https://github.com/21stware/bowel/releases/download/v#{version}/bowel-#{version}-arm64.dmg"
+  version "0.4.13"
+  sha256 arm:   "aa65ea402090ae343b7a9f9df58f83e2794fbe4f80f3a5b41361c78c86d7cb5a",
+         intel: "63f6bbd9b1605cde552ccc5fab5b42084c90ec489a250d3d333f2d9590f2e958"
+
+  url "https://github.com/21stware/bowel/releases/download/v#{version}/bowel-#{version}-#{arch}.dmg"
   name "bowel"
   desc "Desktop client for mihomo"
   homepage "https://bowel.dev/"
@@ -13,7 +16,6 @@ cask "bowel" do
   end
 
   auto_updates true
-  depends_on arch: :arm64
   depends_on macos: :monterey
 
   app "bowel.app"
