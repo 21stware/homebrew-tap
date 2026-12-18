@@ -1,9 +1,9 @@
 cask "bowel" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.5.7"
-  sha256 arm:   "b070cd92a736bffd749b8ebefc9a62d5d8d19e4112c0b14fedb05fc9c116ffd7",
-         intel: "b37f7ab0b8611eeac897a380aac2a6826323cf8d4b3623f88b816bf52124f72f"
+  version "0.5.8"
+  sha256 arm:   "8a373c56d81a48fdb03e971c33565fba768ec7b5d0cf32024f3c4f02cf4e2068",
+         intel: "6ab21947149d91a96c64b7d32a263e791de584fd532a64cc51ef30017a087665"
 
   url "https://github.com/21stware/bowel/releases/download/v#{version}/bowel-#{version}-#{arch}.dmg"
   name "bowel"
